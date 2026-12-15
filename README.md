@@ -75,3 +75,4 @@ No. The virtual camera carries the program mix video only. Overlays and caller l
 Vmix Call is an independent Windows application and is not affiliated with, endorsed by, or sponsored by the makers of vMix or any NDI, SRT, or virtual camera vendor. Product names and trademarks are the property of their respective owners and are used for identification only.
 
 <!-- m:788f72df5d -->
+
